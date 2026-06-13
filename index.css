@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-calm-bg: #0f172a;
+  --color-calm-surface: #1e293b;
+  --color-calm-accent: #38bdf8;
+  --color-calm-text: #f1f5f9;
+  
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+body {
+  background-color: #0f172a;
+  color: #f1f5f9;
+  -webkit-tap-highlight-color: transparent;
+  overflow: hidden; /* Prevent scrolling for app-like feel */
+}
